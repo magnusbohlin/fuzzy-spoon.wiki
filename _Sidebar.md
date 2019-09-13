@@ -1,2 +1,2 @@
 [Home](Home) <br>
-[Getting_started](Getting_started)
+[Getting started](getting-started-in-project)
